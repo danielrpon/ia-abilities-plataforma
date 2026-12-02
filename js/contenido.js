@@ -687,8 +687,8 @@ Termina con: «Responsable: [MI NOMBRE]. Próxima revisión: en un mes».`],
     tarjetas:[
       {id:'N4-26', t:'¿Cuánto avanzó con el programa?', tipo:'encuesta', encuesta:'avance-final',
        intro:'Una sola pregunta, anónima. Responda cuando el facilitador la abra: los resultados se ven en conjunto en la pantalla.'},
-      {id:'N4-22', t:'Cuestionario final del programa', tipo:'enlace', label:'Abrir el cuestionario', url:'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAZAAI_p-2dUM1Y1VEw3QUtHNjNNVTVHS0VKR0VaNE9QQS4u',
-       intro:'Unos seis minutos, anónimo, en Microsoft Forms. Las tres últimas preguntas son sobre el programa completo: escríbalas antes de que conversemos. Los certificados se envían hoy mismo por correo.'},
+      {id:'N4-22', t:'Cuestionario final del programa', tipo:'texto', /* 2-dic-2026: el formulario de Microsoft se borró al cancelar la suscripción; lo reemplaza la encuesta avance-final (N4-26) */
+       intro:'Este año el cierre se mide con la pregunta «¿Cuánto avanzó con el programa?», en la tarjeta de al lado.'},
       {id:'N4-23', t:'Diez minutos para ustedes: qué se queda, qué cambiaría y qué necesitan', tipo:'pasos',
        pasos:['<b>¿Qué se queda en su trabajo?</b>','<b>¿Qué cambiaría?</b>','<b>¿Qué necesita para aplicarlo?</b> Por ejemplo: tiempo, permisos de TI, acompañamiento, más práctica.'],
        intro:'Una ronda oral con tres preguntas; el facilitador pregunta y anota, no defiende ni explica. Si prefiere no hablar, escriba aquí.',
