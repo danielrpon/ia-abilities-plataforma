@@ -685,6 +685,8 @@ Termina con: «Responsable: [MI NOMBRE]. Próxima revisión: en un mes».`],
     nuevo:['<b>No fue magia:</b> cada nivel puso una pieza. La ideación y la priorización van en otro espacio; la fecha llega por correo.'],
     habilita:['<b>El cuestionario final</b> y la ronda de diez minutos para ustedes.'],
     tarjetas:[
+      {id:'N4-26', t:'¿Cuánto avanzó con el programa?', tipo:'encuesta', encuesta:'avance-final',
+       intro:'Una sola pregunta, anónima. Responda cuando el facilitador la abra: los resultados se ven en conjunto en la pantalla.'},
       {id:'N4-22', t:'Cuestionario final del programa', tipo:'enlace', label:'Abrir el cuestionario', url:'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAZAAI_p-2dUM1Y1VEw3QUtHNjNNVTVHS0VKR0VaNE9QQS4u',
        intro:'Unos seis minutos, anónimo, en Microsoft Forms. Las tres últimas preguntas son sobre el programa completo: escríbalas antes de que conversemos. Los certificados se envían hoy mismo por correo.'},
       {id:'N4-23', t:'Diez minutos para ustedes: qué se queda, qué cambiaría y qué necesitan', tipo:'pasos',
@@ -733,6 +735,7 @@ window.ENCUESTAS = [
   { id:'tarea-n3', titulo:'Al usar su asistente con una tarea real, ¿qué fue lo que más le pasó?', tipo:'multiple', opciones:['Respondió con información vieja o genérica','Hizo bien una parte y se perdió en el trabajo largo','Entregó algo con errores y casi no me doy cuenta','Tuve que explicarle otra vez lo mismo: la ficha quedó corta','Funcionó; el problema es que solo lo uso yo','No alcancé a usarlo'] },
   { id:'revisor-n4', titulo:'Mi revisor…', tipo:'multiple', opciones:['Dijo «NO PASA» y corregí con el vigía','Dijo «PASA» y lo comprobé con un enlace','No alcancé'] },
   { id:'piloto-n4', titulo:'Mi tarea programada…', tipo:'multiple', opciones:['Quedó creada y ya corrió','Quedó creada, aún no corre','Mi cuenta no tiene tareas: quedé con el plan B','No pude'] },
+  { id:'avance-final', titulo:'Al cerrar el programa, ¿cuánto avanzó en su manera de trabajar con la IA?', tipo:'multiple', opciones:['Avancé poco: la sigo usando casi igual que antes','Avancé: ya planeo, le doy contexto y reviso lo que entrega','Avancé mucho: tengo mi asistente propio y sé qué le falta para trabajar solo'] },
   { id:'escalon-final', titulo:'Al cerrar el programa: ¿en qué escalón está ahora?', tipo:'escalon' }
 ];
 
