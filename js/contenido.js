@@ -614,16 +614,22 @@ Reglas:
       {id:'N4-25', t:'En vivo · El vigía en piloto automático (tarea programada)', tipo:'texto',
        intro:'El facilitador lo programa en pantalla. Es el mismo vigía, más corto: dos fuentes y una tabla de tres columnas, porque en piloto automático nadie responde preguntas. Para el suyo, use la tarjeta «Práctica 3».',
        pasos:['<b>Configure antes de pegar:</b> cuenta de la empresa · chat nuevo <b>fuera de cualquier proyecto</b> (la tarea no lee archivos del proyecto) · búsqueda en la web activada.',
-              '<b>Pegue el prompt 1.</b> ChatGPT confirma la tarea con su nombre, la instrucción y la hora.',
+              '<b>Pegue el prompt 1</b> en un chat nuevo. ChatGPT arma la tarea y le muestra el resumen: <b>apruebe</b> y queda creada.',
               '<b>Encuéntrela:</b> en la barra lateral, el relojito de tareas programadas. Revise que la instrucción esté completa y la hora sea la correcta. Ahí se pausa, se edita o se borra.',
-              '<b>Recíbala:</b> a los 5 minutos llega el resultado al chat (y el aviso por notificación o correo). Abra un enlace y compruebe la fecha.',
+              '<b>Recíbala:</b> a los 3 minutos llega el resultado al chat (y el aviso por notificación o correo). Abra un enlace y compruebe la fecha.',
               '<b>Vuélvala semanal:</b> pegue el prompt 2 en el chat de la tarea. Si no la va a leer cada lunes, páusela: cada corrida consume uso de la cuenta.'],
-       prompts:[['1 · Crear la tarea (una vez, para probarla)', `Crea una tarea programada para **dentro de 5 minutos, una sola vez**. Nombre: «**Vigía de normas laborales · semanal**».
+       prompts:[['1 · Pedirle a ChatGPT que cree la tarea (corre en 3 minutos)', `Ayúdame a crear una tarea programada. Encárgate tú de configurarla con todo lo que te doy aquí; yo solo apruebo.
 
-Instrucción de la tarea (va completa: no dependas de este chat, de archivos ni de mi memoria): revisa en **el Gestor Normativo de Función Pública (funcionpublica.gov.co/eva/gestornormativo) y en la UGPP (ugpp.gov.co/normas)** si en **los últimos 7 días** se publicaron cambios en **normas laborales o de seguridad social que afecten las novedades de nómina** (incapacidades, licencias, horas extra, aportes). Entrégame una tabla con tres columnas: **qué cambió · enlace · fecha de publicación**. Usa solo esas dos fuentes. Si no hubo cambios, escribe «Sin novedades» y no rellenes. No hagas preguntas: si no pudiste abrir una fuente, dilo en una línea. No concluyas jurídicamente: si algo aplica, escribe «**Revisar con Relaciones Laborales**».`],
+1. **Primera corrida: 3 minutos después de este mensaje** (hora de Colombia), una sola vez, para probarla. Si pasa la prueba, después te pido volverla semanal.
+2. **Nombre:** «Vigía de normas laborales · semanal».
+3. **Avísame** por notificación y por correo cuando termine, y que cada corrida quede en un chat nuevo.
+4. **Instrucción de la tarea** (va completa: no dependas de este chat, de archivos ni de mi memoria):
+Revisa en **el Gestor Normativo de Función Pública (funcionpublica.gov.co/eva/gestornormativo) y en la UGPP (ugpp.gov.co/normas)** si en **los últimos 7 días** se publicaron cambios en **normas laborales o de seguridad social que afecten las novedades de nómina** (incapacidades, licencias, horas extra, aportes). Entrégame una tabla con tres columnas: **qué cambió · enlace · fecha de publicación**. Usa solo esas dos fuentes. Si no hubo cambios, escribe «Sin novedades» y no rellenes. No hagas preguntas: si no pudiste abrir una fuente, dilo en una línea. No concluyas jurídicamente: si algo aplica, escribe «**Revisar con Relaciones Laborales**».
+
+Antes de crearla, muéstrame en máximo 4 líneas el nombre, la hora exacta de la primera corrida y la instrucción, para que yo apruebe.`],
                 ['2 · Volverla semanal (en el mismo chat de la tarea)', `La tarea pasó la prueba. Cámbiala a recurrente: todos los lunes a las 7:30 a. m., hora de Colombia. No cambies la instrucción.`]],
        html:`<details class="otras" open><summary>Qué cambia del vigía a mano al vigía en piloto automático</summary><ol class="steps">
-<li><span><b>Cuándo:</b> dentro de 5 minutos y una sola vez, para probarla. Si pasa, la volvemos semanal. <i>Pauta: primero una vez, después el horario.</i></span></li>
+<li><span><b>Cuándo:</b> 3 minutos después del mensaje y una sola vez, para probarla. Si pasa, la volvemos semanal. <i>Pauta: primero una vez, después el horario.</i></span></li>
 <li><span><b>Sin fases ni preguntas:</b> en piloto automático nadie aprueba el plan. Por eso el encargo es más corto y declara lo que falta en vez de preguntar.</span></li>
 <li><span><b>Dos fuentes y tres columnas:</b> menos piezas, menos cosas que pueden fallar sin nadie mirando.</span></li>
 <li><span><b>La instrucción va completa dentro de la tarea:</b> no lee este chat, ni archivos del proyecto, ni un GPT.</span></li>
