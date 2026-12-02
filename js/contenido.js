@@ -687,6 +687,8 @@ Termina con: «Responsable: [MI NOMBRE]. Próxima revisión: en un mes».`],
     tarjetas:[
       {id:'N4-26', t:'¿Cuánto avanzó con el programa?', tipo:'encuesta', encuesta:'avance-final',
        intro:'Una sola pregunta, anónima. Responda cuando el facilitador la abra: los resultados se ven en conjunto en la pantalla.'},
+      {id:'N4-27', t:'Un comentario para nosotros', tipo:'encuesta', encuesta:'comentario-final',
+       intro:'Anónimo y privado: no se publica en el muro ni en la pantalla. Lo leen solo los facilitadores para mejorar el programa.'},
       {id:'N4-22', t:'Cuestionario final del programa', tipo:'texto', /* 2-dic-2026: el formulario de Microsoft se borró al cancelar la suscripción; lo reemplaza la encuesta avance-final (N4-26) */
        intro:'Este año el cierre se mide con la pregunta «¿Cuánto avanzó con el programa?», en la tarjeta de al lado.'},
       {id:'N4-23', t:'Diez minutos para ustedes: qué se queda, qué cambiaría y qué necesitan', tipo:'pasos',
@@ -736,6 +738,7 @@ window.ENCUESTAS = [
   { id:'revisor-n4', titulo:'Mi revisor…', tipo:'multiple', opciones:['Dijo «NO PASA» y corregí con el vigía','Dijo «PASA» y lo comprobé con un enlace','No alcancé'] },
   { id:'piloto-n4', titulo:'Mi tarea programada…', tipo:'multiple', opciones:['Quedó creada y ya corrió','Quedó creada, aún no corre','Mi cuenta no tiene tareas: quedé con el plan B','No pude'] },
   { id:'avance-final', titulo:'Al cerrar el programa, ¿cuánto avanzó en su manera de trabajar con la IA?', tipo:'multiple', opciones:['Avancé poco: la sigo usando casi igual que antes','Avancé: ya planeo, le doy contexto y reviso lo que entrega','Avancé mucho: tengo mi asistente propio y sé qué le falta para trabajar solo'] },
+  { id:'comentario-final', titulo:'Un comentario para nosotros: ¿qué fue lo más útil del programa y qué mejoraría?', tipo:'abierta' },
   { id:'escalon-final', titulo:'Al cerrar el programa: ¿en qué escalón está ahora?', tipo:'escalon' }
 ];
 
