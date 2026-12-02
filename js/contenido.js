@@ -686,9 +686,7 @@ Termina con: «Responsable: [MI NOMBRE]. Próxima revisión: en un mes».`],
     habilita:['<b>El cuestionario final</b> y la ronda de diez minutos para ustedes.'],
     tarjetas:[
       {id:'N4-26', t:'¿Cuánto avanzó con el programa?', tipo:'encuesta', encuesta:'avance-final',
-       intro:'Una sola pregunta, anónima. Responda cuando el facilitador la abra: los resultados se ven en conjunto en la pantalla.'},
-      {id:'N4-27', t:'Un comentario para nosotros', tipo:'encuesta', encuesta:'comentario-final',
-       intro:'Anónimo y privado: no se publica en el muro ni en la pantalla. Lo leen solo los facilitadores para mejorar el programa.'},
+       intro:'Una pregunta y, si quiere, un comentario para los facilitadores. Anónimo: en la pantalla se ve solo el conteo del grupo; su comentario no se publica.'},
       {id:'N4-22', t:'Cuestionario final del programa', tipo:'texto', /* 2-dic-2026: el formulario de Microsoft se borró al cancelar la suscripción; lo reemplaza la encuesta avance-final (N4-26) */
        intro:'Este año el cierre se mide con la pregunta «¿Cuánto avanzó con el programa?», en la tarjeta de al lado.'},
       {id:'N4-23', t:'Diez minutos para ustedes: qué se queda, qué cambiaría y qué necesitan', tipo:'pasos',
@@ -737,7 +735,7 @@ window.ENCUESTAS = [
   { id:'tarea-n3', titulo:'Al usar su asistente con una tarea real, ¿qué fue lo que más le pasó?', tipo:'multiple', opciones:['Respondió con información vieja o genérica','Hizo bien una parte y se perdió en el trabajo largo','Entregó algo con errores y casi no me doy cuenta','Tuve que explicarle otra vez lo mismo: la ficha quedó corta','Funcionó; el problema es que solo lo uso yo','No alcancé a usarlo'] },
   { id:'revisor-n4', titulo:'Mi revisor…', tipo:'multiple', opciones:['Dijo «NO PASA» y corregí con el vigía','Dijo «PASA» y lo comprobé con un enlace','No alcancé'] },
   { id:'piloto-n4', titulo:'Mi tarea programada…', tipo:'multiple', opciones:['Quedó creada y ya corrió','Quedó creada, aún no corre','Mi cuenta no tiene tareas: quedé con el plan B','No pude'] },
-  { id:'avance-final', titulo:'Al cerrar el programa, ¿cuánto avanzó en su manera de trabajar con la IA?', tipo:'multiple', opciones:['Avancé poco: la sigo usando casi igual que antes','Avancé: ya planeo, le doy contexto y reviso lo que entrega','Avancé mucho: tengo mi asistente propio y sé qué le falta para trabajar solo'] },
+  { id:'avance-final', titulo:'Al cerrar el programa, ¿cuánto avanzó en su manera de trabajar con la IA?', tipo:'multiple', opciones:['Avancé poco: la sigo usando casi igual que antes','Avancé: ya planeo, le doy contexto y reviso lo que entrega','Avancé mucho: tengo mi asistente propio y sé qué le falta para trabajar solo'], comentario:'Comentarios y retroalimentación para los facilitadores y Freaknerd (opcional y privado: no se publica en el muro ni en la pantalla).' },
   { id:'comentario-final', titulo:'Un comentario para nosotros: ¿qué fue lo más útil del programa y qué mejoraría?', tipo:'abierta' },
   { id:'escalon-final', titulo:'Al cerrar el programa: ¿en qué escalón está ahora?', tipo:'escalon' }
 ];

@@ -28,7 +28,7 @@
 <script src="vendor/supabase.min.js"></script>
 <script src="js/config.js?v=2026-11-02a"></script>
 <script src="js/db.js?v=2026-10-29q"></script>
-<script src="js/contenido.js?v=2026-12-02e"></script>
+<script src="js/contenido.js?v=2026-12-02f"></script>
 <script src="js/common.js?v=2026-12-02b"></script>
 <script src="js/grupos.js?v=2026-10-29q"></script>
 <script>
@@ -415,7 +415,11 @@ function encuesta(){
   }
   if (E.tipo === 'semaforo') b = `<p class="hint">Por intuición: marque un color en cada caso y envíe.</p><ul class="cases compactos">${SEMAFORO[U.C].map(([t], j) => `<li class="case"><span>${j + 1}. ${esc(t)}</span><span class="vote" role="group" aria-label="Color del caso ${j + 1}">${['v', 'a', 'r'].map(x => `<button class="dot ${x}" data-sem="${j}" data-val="${x}" aria-pressed="false" aria-label="${COLOR[x]}"></button>`).join('')}</span></li>`).join('')}</ul>
     <div class="enc-foot"><span id="sem-n">0 de ${SEMAFORO[U.C].length} marcados</span><button class="btn" data-resp="sem">Enviar mis votos</button></div>`;
-  if (E.tipo === 'multiple') b = `<div class="pick">${E.opciones.map((o, j) => `<button data-resp="op" data-op="${j}"><span class="k">${j + 1}</span><span class="t">${esc(o)}</span></button>`).join('')}</div>`;
+  /* 2-dic-2026: con E.comentario, se elige la opción, se escribe un comentario opcional (privado: no se muestra en resultados) y se envía */
+  if (E.tipo === 'multiple' && E.comentario) b = `<div class="pick">${E.opciones.map((o, j) => `<button data-mpick="${j}" aria-pressed="false"><span class="k">${j + 1}</span><span class="t">${esc(o)}</span></button>`).join('')}</div>
+      <p class="hint" style="margin-top:12px">${esc(E.comentario)}</p><textarea id="enc-txt" maxlength="1000" placeholder="Opcional…"></textarea>
+      <div class="enc-foot"><span></span><button class="btn" data-resp="opc" disabled>Enviar</button></div>`;
+  else if (E.tipo === 'multiple') b = `<div class="pick">${E.opciones.map((o, j) => `<button data-resp="op" data-op="${j}"><span class="k">${j + 1}</span><span class="t">${esc(o)}</span></button>`).join('')}</div>`;
   if (E.tipo === 'abierta') b = `<textarea id="enc-txt" maxlength="1000" placeholder="Su respuesta…"></textarea><div class="prompt-a" style="padding:12px 0 0"><button class="btn" data-resp="txt">Enviar</button><button class="btn alt" data-resp="omitir">Ahora no</button></div>`;
   $('#enc-b').innerHTML = b + '<div class="err" id="enc-err"></div>';
   box.hidden = false;
@@ -465,6 +469,10 @@ document.addEventListener('click', async e => {
     $('#pick-d').textContent = ESCALERA[+b.dataset.pick].d;
     $('#enc-b [data-resp="esc"]').disabled = false; return;
   }
+  if (b.dataset.mpick !== undefined){
+    b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    $('#enc-b [data-resp="opc"]').disabled = false; return;
+  }
   if (b.dataset.sem !== undefined){
     b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
     $('#sem-n').textContent = `${document.querySelectorAll('#enc-b .vote').length - [...document.querySelectorAll('#enc-b .vote')].filter(g => !g.querySelector('[aria-pressed="true"]')).length} de ${SEMAFORO[U.C].length} marcados`;
@@ -490,6 +498,7 @@ document.addEventListener('click', async e => {
     if (r === 'omitir') { store.set('enc-' + S.encuesta, 'omitida'); $('#enc').hidden = true; render(); return; }
     if (r === 'txt') { const t = ($('#enc-txt').value || '').trim().slice(0, 1000); if (t) responder({ texto: t }); return; }
     if (r === 'op') return responder({ opcion: Number(b.dataset.op) });
+    if (r === 'opc') { const p = document.querySelector('#enc-b [data-mpick][aria-pressed="true"]'); if (!p) return; const t = ($('#enc-txt').value || '').trim().slice(0, 1000); return responder(t ? { opcion: Number(p.dataset.mpick), texto: t } : { opcion: Number(p.dataset.mpick) }); }
     if (r === 'esc') { const p = document.querySelector('#enc-b [data-pick][aria-pressed="true"]'); if (p) responder({ escalon: Number(p.dataset.pick) }); return; }
     if (r === 'sem') {
       const casos = SEMAFORO[U.C].map((_, j) => { const p = document.querySelector(`#enc-b .dot[data-sem="${j}"][aria-pressed="true"]`); return p ? p.dataset.val : null; });
