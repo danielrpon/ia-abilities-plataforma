@@ -504,32 +504,41 @@ window.NIVELES = [
     habilita:['<b>El encargo completo de su vigía,</b> con sus cuatro criterios de «listo», en el muro.'],
     tarjetas:[
       {id:'N4-24', t:'En vivo · El vigía de normas laborales, ya lleno', tipo:'texto',
-       intro:'El facilitador lo corre en pantalla con este encargo ya lleno (ejemplo con fuentes públicas reales). Usted puede copiarlo y correrlo a la par en su cuenta de la empresa, o seguirlo en la pantalla. Para su propio vigía, use la tarjeta «Práctica 1» y cambie tema, fuentes y área.',
+       intro:'El facilitador lo corre en pantalla con este encargo ya definido para Puntos Colombia: <b>lo resaltado es lo que decidimos</b> siguiendo las pautas del programa (fuentes públicas reales). Usted puede copiarlo y correrlo a la par en su cuenta de la empresa, o seguirlo en la pantalla. Para su propio vigía, use la tarjeta «Práctica 1» y cambie tema, fuentes y área.',
        pasos:['<b>Chat nuevo</b> en ChatGPT, con un modelo de razonamiento si se puede elegir y la búsqueda en la web activada.',
               '<b>Pegue el prompt 1.</b> Debe devolver solo el plan y hasta tres preguntas, sin buscar todavía.',
               '<b>Responda las preguntas</b> y pegue el prompt 2. El vigía busca y entrega el boletín.',
               '<b>Compruebe usted:</b> abra un enlace del boletín y mire la fecha. El juez final es usted.'],
-       prompts:[['1 · El encargo del vigía, por fases', `Vas a trabajar como mi especialista «Vigía de normas laborales». No estuviste en ninguna reunión: todo lo que necesitas está en este encargo.
+       prompts:[['1 · El encargo del vigía, por fases', `Vas a trabajar como mi especialista «**Vigía de normas laborales**». No estuviste en ninguna reunión: todo lo que necesitas está en este encargo.
 
-CARGO. Revisas si hubo cambios en normas laborales y de seguridad social que afecten la validación de novedades de nómina, y me los señalas. Se te llama cuando quiero saber si mi asistente «Validador de novedades» quedó desactualizado.
+CARGO. Revisas si hubo cambios en **normas laborales y de seguridad social** que afecten **la validación quincenal de novedades de nómina de Puntos Colombia** (incapacidades, licencias, horas extra, aportes), y me los señalas. Se te llama cuando quiero saber si mi asistente «**Validador de novedades**» quedó desactualizado.
 
-LLAVES. Solo puedes buscar en la web, y solo en estas fuentes: Ministerio del Trabajo (mintrabajo.gov.co), UGPP (ugpp.gov.co) y SUIN-Juriscol (suin-juriscol.gov.co). No uses blogs, noticias ni redes como fuente. No uses archivos ni datos de personas.
+LLAVES. Solo puedes buscar en la web, y solo en estas fuentes: **Ministerio del Trabajo (mintrabajo.gov.co), UGPP (ugpp.gov.co) y SUIN-Juriscol (suin-juriscol.gov.co)**. No uses blogs, noticias ni redes como fuente. No uses archivos ni datos de personas.
 
-VENTANA. Cambios publicados entre el 1 de noviembre de 2026 y hoy.
+VENTANA. Cambios publicados entre el **1 de noviembre de 2026** y hoy.
 
 TRABAJA POR FASES.
 Fase 1 · Plan. No busques todavía. Dime en máximo 6 líneas cómo lo vas a hacer y hazme hasta 3 preguntas si algo no está claro. Espera a que yo escriba «aprobado».
 Fase 2 · Búsqueda. Revisa cada fuente de la lista. Anota qué revisaste en cada una.
-Fase 3 · Boletín. Entrega una tabla con estas columnas: qué cambió · fuente (enlace) · fecha de publicación · qué parte de la validación de novedades toca · qué revisaría yo en la ficha de mi asistente.
+Fase 3 · Boletín. Entrega una tabla con estas columnas: **qué cambió · fuente (enlace) · fecha de publicación · qué tipo de novedad toca · qué revisaría yo en la ficha del Validador**.
 
-QUÉ NO HACES. No concluyes jurídicamente ni recomiendas decisiones sobre personas: señalas y remites a Relaciones Laborales. No inventas normas, cifras ni fechas. Si no puedes abrir una fuente, lo dices.
+QUÉ NO HACES. No concluyes jurídicamente ni recomiendas decisiones sobre personas: señalas y remites a **Relaciones Laborales de Cultura y Talento**. No inventas normas, cifras ni fechas. Si no puedes abrir una fuente, lo dices.
 
 LISTO CUANDO (criterios que yo puedo comprobar):
 1. Cada cambio trae un enlace a una de las fuentes de la lista y su fecha de publicación.
 2. Todas las fechas están dentro de la ventana.
 3. Al final hay una línea por cada fuente: «revisada, con cambios», «revisada, sin cambios» o «no pude abrirla».
 4. Si no hubo cambios, el boletín dice «Sin novedades en la ventana» y no rellena.`],
-                ['2 · Aprobar el plan', `Aprobado. Ejecuta las fases 2 y 3.`]]},
+                ['2 · Aprobar el plan', `Aprobado. Ejecuta las fases 2 y 3.`]],
+       html:`<details class="otras" open><summary>Así lo definimos: recórralo pieza por pieza (lo resaltado es nuestra decisión)</summary><ol class="steps">
+<li><span><b>Nombre:</b> «Vigía de normas laborales». Un especialista con un solo oficio, no un asistente para todo.</span></li>
+<li><span><b>Cargo (qué servicio presta y cuándo se le llama):</b> cuida la validación quincenal de novedades de nómina. Se le llama cuando queremos saber si el «Validador de novedades», el asistente del nivel 03, quedó viejo. <i>Pauta: el cargo no es el rol; dice para qué existe.</i></span></li>
+<li><span><b>Llaves:</b> solo web y solo tres fuentes oficiales y públicas. Nada de archivos ni datos de personas. <i>Pauta: la llave más liviana; los datos reales pasan por TI.</i></span></li>
+<li><span><b>Ventana:</b> desde el 1 de noviembre. <i>Pauta: sin fecha, el agente trae lo de siempre y no se puede comprobar.</i></span></li>
+<li><span><b>Plan por fases:</b> primero el plan, yo apruebo, después busca y entrega. <i>Pauta: un trabajo grande va por fases y cada fase tiene su «listo».</i></span></li>
+<li><span><b>Qué no hace:</b> no concluye jurídicamente; remite a Relaciones Laborales. <i>Pauta: el especialista señala, la persona decide.</i></span></li>
+<li><span><b>Listo cuando:</b> cuatro criterios que se responden sí o no mirando el boletín: enlace, fecha, una línea por fuente y «Sin novedades» si no hay nada. <i>Pauta: si no se puede contar o señalar, no es criterio.</i></span></li></ol>
+<p><b>Para el suyo:</b> cambie lo resaltado (nombre, proceso, asistente, fuentes, ventana, columnas y área) con la tarjeta «Práctica 1». Lo demás se queda igual.</p></details>`},
       {id:'N4-17', t:'Práctica 1 · Escriba el encargo de su vigía y córralo por fases', tipo:'prompt',
        intro:'Individual, en su cuenta de la empresa, con fuentes públicas y ningún dato de personas ni del proceso. Su vigía vigila la fuente de la verdad de la que depende su asistente y avisa cuando la ficha se quedó vieja. <b>Escoja el tema según su asistente:</b> nómina y relaciones laborales, cambios en normas laborales y de seguridad social; compensación, indicadores públicos que mueven la política salarial; selección, señales públicas del mercado laboral; desarrollo, cultura, bienestar y comunicaciones, dos a cuatro publicaciones que su área ya sigue (con nombre). Las fuentes las define cada quien y las valida con el área responsable. Si no tiene un tema con fuente externa, use dos a cuatro publicaciones que su área ya sigue. Si su cuenta no busca en la web, abra usted las fuentes en el navegador, copie el texto de una novedad y péguelo en el chat como fuente.',
        pasos:['<b>Abra y llene (4\'):</b> es el encargo de la lámina 13 en versión completa (las mismas cuatro piezas, más fases y «listo»). Copie el prompt y reemplace los corchetes: tema, proceso, nombre de su asistente, dos a cuatro fuentes, ventana (del 1 de noviembre a hoy) y área responsable.',
@@ -609,10 +618,16 @@ Reglas:
               '<b>Encuéntrela:</b> en la barra lateral, el relojito de tareas programadas. Revise que la instrucción esté completa y la hora sea la correcta. Ahí se pausa, se edita o se borra.',
               '<b>Recíbala:</b> a los 5 minutos llega el resultado al chat (y el aviso por notificación o correo). Abra un enlace y compruebe la fecha.',
               '<b>Vuélvala semanal:</b> pegue el prompt 2 en el chat de la tarea. Si no la va a leer cada lunes, páusela: cada corrida consume uso de la cuenta.'],
-       prompts:[['1 · Crear la tarea (una vez, para probarla)', `Crea una tarea programada para dentro de 5 minutos, una sola vez. Nombre: «Vigía de normas laborales».
+       prompts:[['1 · Crear la tarea (una vez, para probarla)', `Crea una tarea programada para **dentro de 5 minutos, una sola vez**. Nombre: «**Vigía de normas laborales · semanal**».
 
-Instrucción de la tarea (va completa: no dependas de este chat, de archivos ni de mi memoria): revisa en el Ministerio del Trabajo (mintrabajo.gov.co) y en la UGPP (ugpp.gov.co) si en los últimos 7 días se publicaron cambios en normas laborales o de seguridad social. Entrégame una tabla con tres columnas: qué cambió · enlace · fecha de publicación. Usa solo esas dos fuentes. Si no hubo cambios, escribe «Sin novedades» y no rellenes. No hagas preguntas: si no pudiste abrir una fuente, dilo en una línea. No concluyas jurídicamente: si algo aplica, escribe «Revisar con Relaciones Laborales».`],
-                ['2 · Volverla semanal (en el mismo chat de la tarea)', `La tarea pasó la prueba. Cámbiala a recurrente: todos los lunes a las 7:30 a. m., hora de Colombia. No cambies la instrucción.`]]},
+Instrucción de la tarea (va completa: no dependas de este chat, de archivos ni de mi memoria): revisa en **el Ministerio del Trabajo (mintrabajo.gov.co) y en la UGPP (ugpp.gov.co)** si en **los últimos 7 días** se publicaron cambios en **normas laborales o de seguridad social que afecten las novedades de nómina** (incapacidades, licencias, horas extra, aportes). Entrégame una tabla con tres columnas: **qué cambió · enlace · fecha de publicación**. Usa solo esas dos fuentes. Si no hubo cambios, escribe «Sin novedades» y no rellenes. No hagas preguntas: si no pudiste abrir una fuente, dilo en una línea. No concluyas jurídicamente: si algo aplica, escribe «**Revisar con Relaciones Laborales**».`],
+                ['2 · Volverla semanal (en el mismo chat de la tarea)', `La tarea pasó la prueba. Cámbiala a recurrente: todos los lunes a las 7:30 a. m., hora de Colombia. No cambies la instrucción.`]],
+       html:`<details class="otras" open><summary>Qué cambia del vigía a mano al vigía en piloto automático</summary><ol class="steps">
+<li><span><b>Cuándo:</b> dentro de 5 minutos y una sola vez, para probarla. Si pasa, la volvemos semanal. <i>Pauta: primero una vez, después el horario.</i></span></li>
+<li><span><b>Sin fases ni preguntas:</b> en piloto automático nadie aprueba el plan. Por eso el encargo es más corto y declara lo que falta en vez de preguntar.</span></li>
+<li><span><b>Dos fuentes y tres columnas:</b> menos piezas, menos cosas que pueden fallar sin nadie mirando.</span></li>
+<li><span><b>La instrucción va completa dentro de la tarea:</b> no lee este chat, ni archivos del proyecto, ni un GPT.</span></li>
+<li><span><b>Usted sigue siendo el juez:</b> cuando llegue, abre un enlace y mira la fecha. Y si no la va a leer cada lunes, la pausa: cada corrida consume uso de la cuenta.</span></li></ol></details>`},
       {id:'N4-19', t:'Práctica 3 · Programe un vigía sencillo: primero una vez, después cada semana', tipo:'texto',
        intro:'Una tarea corta y sencilla: el mismo tema de su vigía, pero solo dos fuentes y una tabla de tres columnas. Primero corre una vez, dentro de pocos minutos; si llega bien, la vuelve semanal. El facilitador dicta la hora.',
        pasos:['<b>Cree (5\'):</b> chat nuevo, <b>fuera de cualquier proyecto</b>, en la cuenta de la empresa. Pegue el prompt 1 y llene tres cosas: el tema, dos fuentes y la hora que dicte el facilitador. ChatGPT muestra la confirmación de la tarea.',

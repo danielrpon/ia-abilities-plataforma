@@ -131,10 +131,12 @@
 
   /* Prompts copiables: se registran en una lista y los botones guardan el índice */
   U.PROMPTS = [];
+  /* 2-dic-2026: **texto** se ve en negrilla resaltada (lo que decidió el facilitador en un ejemplo ya lleno); al copiar o enviar sale sin asteriscos */
+  U.sinMarcas = t => String(t || '').replace(/\*\*(.+?)\*\*/gs, '$1');
   U.promptBox = (text, label, cls) => {
-    const i = U.PROMPTS.push(text) - 1;
+    const i = U.PROMPTS.push(U.sinMarcas(text)) - 1;
     return `<div class="prompt ${cls || ''}"><div class="prompt-h"><span>${U.esc(label || 'Prompt')}</span></div>
-      <pre>${U.esc(text)}</pre>
+      <pre>${U.esc(text).replace(/\*\*(.+?)\*\*/gs, '<b class="def">$1</b>')}</pre>
       <div class="prompt-a"><button class="btn" data-copy="${i}">${U.ICON_COPY}Copiar</button>
       <button class="btn alt" data-wa="${i}">${U.ICON_WA}Enviármelo por WhatsApp</button></div></div>`;
   };

@@ -336,3 +336,6 @@ details.notas>summary{grid-template-columns:auto 1fr auto;}
 .mesa-tag{display:inline-block;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accdk);margin-bottom:4px;}
 details.otras{margin-top:12px;}
 details.otras summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--accdk);padding:6px 0;}
+
+/* 2-dic-2026: lo definido por el facilitador dentro de un prompt de ejemplo */
+.prompt pre b.def { font-weight: 800; background: rgba(255, 196, 0, .28); border-radius: 2px; padding: 0 2px; }
