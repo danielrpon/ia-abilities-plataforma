@@ -513,7 +513,7 @@ window.NIVELES = [
 
 CARGO. Revisas si hubo cambios en **normas laborales y de seguridad social** que afecten **la validación quincenal de novedades de nómina de Puntos Colombia** (incapacidades, licencias, horas extra, aportes), y me los señalas. Se te llama cuando quiero saber si mi asistente «**Validador de novedades**» quedó desactualizado.
 
-LLAVES. Solo puedes buscar en la web, y solo en estas fuentes: **Ministerio del Trabajo (mintrabajo.gov.co), UGPP (ugpp.gov.co) y SUIN-Juriscol (suin-juriscol.gov.co)**. No uses blogs, noticias ni redes como fuente. No uses archivos ni datos de personas.
+LLAVES. Solo puedes buscar en la web, y solo en estas fuentes: **Gestor Normativo de Función Pública (funcionpublica.gov.co/eva/gestornormativo), UGPP (ugpp.gov.co/normas) y normatividad del Ministerio de Salud (minsalud.gov.co)**. No uses blogs, noticias ni redes como fuente. No uses archivos ni datos de personas.
 
 VENTANA. Cambios publicados entre el **1 de noviembre de 2026** y hoy.
 
@@ -533,7 +533,7 @@ LISTO CUANDO (criterios que yo puedo comprobar):
        html:`<details class="otras" open><summary>Así lo definimos: recórralo pieza por pieza (lo resaltado es nuestra decisión)</summary><ol class="steps">
 <li><span><b>Nombre:</b> «Vigía de normas laborales». Un especialista con un solo oficio, no un asistente para todo.</span></li>
 <li><span><b>Cargo (qué servicio presta y cuándo se le llama):</b> cuida la validación quincenal de novedades de nómina. Se le llama cuando queremos saber si el «Validador de novedades», el asistente del nivel 03, quedó viejo. <i>Pauta: el cargo no es el rol; dice para qué existe.</i></span></li>
-<li><span><b>Llaves:</b> solo web y solo tres fuentes oficiales y públicas. Nada de archivos ni datos de personas. <i>Pauta: la llave más liviana; los datos reales pasan por TI.</i></span></li>
+<li><span><b>Llaves:</b> solo web y solo tres fuentes oficiales y públicas, que abren bien para un buscador automático (Mintrabajo y SUIN-Juriscol suelen bloquearlo). Nada de archivos ni datos de personas. <i>Pauta: la llave más liviana; los datos reales pasan por TI.</i></span></li>
 <li><span><b>Ventana:</b> desde el 1 de noviembre. <i>Pauta: sin fecha, el agente trae lo de siempre y no se puede comprobar.</i></span></li>
 <li><span><b>Plan por fases:</b> primero el plan, yo apruebo, después busca y entrega. <i>Pauta: un trabajo grande va por fases y cada fase tiene su «listo».</i></span></li>
 <li><span><b>Qué no hace:</b> no concluye jurídicamente; remite a Relaciones Laborales. <i>Pauta: el especialista señala, la persona decide.</i></span></li>
@@ -620,7 +620,7 @@ Reglas:
               '<b>Vuélvala semanal:</b> pegue el prompt 2 en el chat de la tarea. Si no la va a leer cada lunes, páusela: cada corrida consume uso de la cuenta.'],
        prompts:[['1 · Crear la tarea (una vez, para probarla)', `Crea una tarea programada para **dentro de 5 minutos, una sola vez**. Nombre: «**Vigía de normas laborales · semanal**».
 
-Instrucción de la tarea (va completa: no dependas de este chat, de archivos ni de mi memoria): revisa en **el Ministerio del Trabajo (mintrabajo.gov.co) y en la UGPP (ugpp.gov.co)** si en **los últimos 7 días** se publicaron cambios en **normas laborales o de seguridad social que afecten las novedades de nómina** (incapacidades, licencias, horas extra, aportes). Entrégame una tabla con tres columnas: **qué cambió · enlace · fecha de publicación**. Usa solo esas dos fuentes. Si no hubo cambios, escribe «Sin novedades» y no rellenes. No hagas preguntas: si no pudiste abrir una fuente, dilo en una línea. No concluyas jurídicamente: si algo aplica, escribe «**Revisar con Relaciones Laborales**».`],
+Instrucción de la tarea (va completa: no dependas de este chat, de archivos ni de mi memoria): revisa en **el Gestor Normativo de Función Pública (funcionpublica.gov.co/eva/gestornormativo) y en la UGPP (ugpp.gov.co/normas)** si en **los últimos 7 días** se publicaron cambios en **normas laborales o de seguridad social que afecten las novedades de nómina** (incapacidades, licencias, horas extra, aportes). Entrégame una tabla con tres columnas: **qué cambió · enlace · fecha de publicación**. Usa solo esas dos fuentes. Si no hubo cambios, escribe «Sin novedades» y no rellenes. No hagas preguntas: si no pudiste abrir una fuente, dilo en una línea. No concluyas jurídicamente: si algo aplica, escribe «**Revisar con Relaciones Laborales**».`],
                 ['2 · Volverla semanal (en el mismo chat de la tarea)', `La tarea pasó la prueba. Cámbiala a recurrente: todos los lunes a las 7:30 a. m., hora de Colombia. No cambies la instrucción.`]],
        html:`<details class="otras" open><summary>Qué cambia del vigía a mano al vigía en piloto automático</summary><ol class="steps">
 <li><span><b>Cuándo:</b> dentro de 5 minutos y una sola vez, para probarla. Si pasa, la volvemos semanal. <i>Pauta: primero una vez, después el horario.</i></span></li>
